@@ -1,0 +1,20 @@
+﻿@model Student
+@{
+    ViewData["Title"] = "Edit Student";
+    ViewBag.IsEdit = true;
+}
+
+<h2>Edit Student</h2>
+
+<form asp-action="Edit" method="post" class="col-md-6">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <partial name="_StudentFields" />
+
+    <button type="submit" class="btn btn-warning">Save Changes</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mt-5">
+    <h1 class="display-5">Student Record Management System</h1>
+    <p class="lead">
+        A web application that helps school staff add, view, search, update and delete
+        student records stored in a MySQL database.
+    </p>
+    <a asp-controller="Students" asp-action="Index" class="btn btn-primary btn-lg">Manage Students</a>
+    <a asp-controller="Students" asp-action="Create" class="btn btn-success btn-lg">Add Student</a>
+</div>
