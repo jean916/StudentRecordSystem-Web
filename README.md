@@ -62,3 +62,10 @@ No student found
 Database (phpMyAdmin)
 
 Database tables
+### Database design
+![Designer view](screenshots/designer.PNG)
+![Students table structure](screenshots/structure.PNG)
+
+### Edit student
+![Edit page](screenshots/edit.PNG)
+
