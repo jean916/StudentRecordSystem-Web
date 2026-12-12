@@ -84,3 +84,5 @@ The connection string is in `StudentRecordSystem/appsettings.json` (user `root`,
 
 ![Relationship between students and courses](screenshots/designer.PNG)
 
+![Students table data](screenshots/browse.png)
+
